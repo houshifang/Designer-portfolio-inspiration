@@ -96,11 +96,6 @@ const portfolioSites = [
     image: "./images/ivan-kalkaev.webp",
   },
   {
-    title: "Jaber Elferkh",
-    url: "https://jaberelferkh.com/",
-    image: "./images/jaber-elferkh.webp",
-  },
-  {
     title: "Katherine Hu",
     url: "https://katherineyhu.com/",
     image: "./images/katherine-hu.webp",
